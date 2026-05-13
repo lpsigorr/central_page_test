@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Company Portal - Internal Hub</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1>🏢 Company Portal</h1>
+                <p class="subtitle">Your central hub for everything</p>
+            </div>
+            <div class="user-info">
+                <span class="user-name">Igor Lopes Oliveira</span>
+                <span class="user-role">IT Administrator</span>
+            </div>
+        </header>
+
+        <!-- Search Bar -->
+        <div class="search-section">
+            <div class="search-container">
+                <input 
+                    type="text" 
+                    id="searchInput" 
+                    class="search-input" 
+                    placeholder="Search employees, departments, documents..."
+                    autocomplete="off"
+                >
+                <button class="search-button" id="searchButton">
+                    🔍 Search
+                </button>
+            </div>
+            <div class="search-filters">
+                <button class="filter-btn active" data-type="all">All</button>
+                <button class="filter-btn" data-type="users">Employees</button>
+                <button class="filter-btn" data-type="products">Equipment</button>
+                <button class="filter-btn" data-type="posts">Announcements</button>
+            </div>
+        </div>
+
+        <!-- Quick Links Section -->
+        <div class="quick-links-section">
+            <h2>Quick Access</h2>
+            <div class="quick-links-grid">
+                <a href="#" class="quick-link" data-section="users">
+                    <span class="icon">👥</span>
+                    <span class="label">Employee Directory</span>
+                    <span class="count" id="usersCount">Loading...</span>
+                </a>
+                <a href="#" class="quick-link" data-section="products">
+                    <span class="icon">🚚</span>
+                    <span class="label">Fleet & Equipment</span>
+                    <span class="count" id="productsCount">Loading...</span>
+                </a>
+                <a href="#" class="quick-link" data-section="posts">
+                    <span class="icon">📢</span>
+                    <span class="label">Announcements</span>
+                    <span class="count" id="postsCount">Loading...</span>
+                </a>
+                <a href="#" class="quick-link" data-section="todos">
+                    <span class="icon">✓</span>
+                    <span class="label">Tasks</span>
+                    <span class="count" id="todosCount">Loading...</span>
+                </a>
+            </div>
+        </div>
+
+        <!-- Results Section -->
+        <div class="results-section" id="resultsSection">
+            <div class="results-header">
+                <h2 id="resultsTitle">Search Results</h2>
+                <span class="results-count" id="resultsCount"></span>
+            </div>
+            <div id="resultsContainer" class="results-container">
+                <!-- Results will be populated here -->
+            </div>
+        </div>
+
+        <!-- Loading Indicator -->
+        <div class="loading" id="loadingIndicator">
+            <div class="spinner"></div>
+            <p>Loading data...</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
